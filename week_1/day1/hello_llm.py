@@ -15,7 +15,7 @@ model = "openai/gpt-oss-120b"
 
 role ="user"
 #prompt = input("enter your prompt:");
-prompt ="is MS DHONI known for thrashing RCB?"
+prompt ="who is MS DHONI?"
 
 message ={
     "role" : role,
